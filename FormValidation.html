@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>form validation</title>
+
+    <link rel="stylesheet" href="./FromValidation.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+1sBE5LSAe1Q5EnTBbe7XTBu bt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXchatu5G2KQGzg=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer">
+</head>
+
+<body>
+
+    <section class="container">
+
+        <h2>Registration Form 🔥</h2>
+
+        <form>
+
+            <div class="form-input">
+                <label for="name">Name:</label>
+                <input type="text" placeholder="Enter your name" id="name">
+            </div>
+
+            <div class="form-input">
+                <label for="email">Email:</label>
+                <input type="email" placeholder="Enter your email" id="email">
+            </div>
+
+            <div class="form-input">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" placeholder="Enter your phone number" id="phone">
+            </div>
+
+            <div class="form-input">
+                <label for="password">Password:</label>
+                <input type="password" placeholder="Enter your password" id="password">
+                <i class="fa-solid fa-eye eye" id="password-eye"></i>
+            </div>
+
+            <div class="form-input">
+                <label for="cpassword">Confirm Password:</label>
+                <input type="password" placeholder="Confirm your password" id="cpassword">
+                <i class="fa-solid fa-eye eye" id="cpassword-eye"></i>
+            </div>
+
+            <p id="error-info"></p>
+
+            <input type="submit" value="Register" id="register-btn">
+
+        </form>
+
+    </section>
+
+    <script src="./FromValidation.js"></script>
+
+</body>
+</html>
